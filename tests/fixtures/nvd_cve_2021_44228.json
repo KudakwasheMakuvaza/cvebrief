@@ -1,0 +1,62 @@
+{
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2021-44228",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Log4j2 2.0-beta9 through 2.15.0 contains a remote code execution vulnerability in JNDI lookup handling when attacker-controlled data is logged."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL"
+              }
+            }
+          ]
+        },
+        "references": [
+          {
+            "url": "https://logging.apache.org/log4j/2.x/security.html"
+          },
+          {
+            "url": "https://www.cisa.gov/news-events/alerts/2021/12/10/apache-log4j-vulnerability-guidance"
+          }
+        ],
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-917"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:log4j:2.14.1:*:*:*:*:*:*:*"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "published": "2021-12-10T10:15:09.143",
+        "lastModified": "2023-04-03T17:15:07.467"
+      }
+    }
+  ],
+  "totalResults": 1
+}
